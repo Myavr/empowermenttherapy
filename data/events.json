@@ -103,6 +103,36 @@
       "presenter": "Myra Walden, MA Clinical Psychology, NVC Certified Trainer",
       "link": "contact.html",
       "link_label": "Contact us to register."
+    },
+    {
+      "title": "Level 1: Foundation | Empowerment Therapy",
+      "schedule_type": "Recurring",
+      "date": "2027-01-07",
+      "end_date": "2027-06-17",
+      "recurrence": "Every Thursday",
+      "times": [
+        "8:00–9:30 AM  Chicago (CST)",
+        "Thursdays, 7:30–9:00 PM India (IST)"
+      ],
+      "location": "Online",
+      "description": {
+        "body": [
+          {
+            "type": "p",
+            "text": "Are you a counsellor, therapist, coach, teacher, or working in another helping profession?\n\nWhat if you could bring more empathy, awareness, and connection into the way you support others?\n\nExplore the foundation of Empowerment Therapy through experiential learning, community, reflection, and practical exercises.\n\nDevelop skills in empathic listening, self-awareness, personal responsibility, and creating more empowering relationships — enriching both your personal life and your work with others.\n",
+            "columns": false,
+            "items": [
+              "Program details:\n\n* Starts: January 7th\n* Duration: 6 months\n* 24 weekly sessions\n* Thursdays, 8:00–9:30 AM  Chicago (CST) - India (IST): Thursdays, 7:30–9:00 PM \n* Online",
+              "Schedule a 45-minute orientation meeting with Myra Walden to learn more.\n\nhttps://empowermenttherapy.net/programs.html"
+            ]
+          }
+        ]
+      },
+      "prices": [
+        "Monthly contribution: $30–$50 USD (sliding scale)"
+      ],
+      "presenter": "Myra Walden and Priti ",
+      "link": "https://empowermenttherapy.net/contact.html"
     }
   ]
 }
