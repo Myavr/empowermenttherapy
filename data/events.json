@@ -125,7 +125,7 @@
           {
             "type": "ul",
             "text": "**Program details:**\n\nStarts: January 7th\nDuration: 6 months\n24 weekly sessions\nThursdays, 8:00–9:30 AM  Chicago (CST) - India (IST): Thursdays, 7:30–9:00 PM \nOnline",
-            "columns": false
+            "columns": true
           },
           {
             "type": "note",
